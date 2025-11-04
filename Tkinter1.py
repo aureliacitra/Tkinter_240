@@ -1,4 +1,5 @@
 import tkinter as tk  # menginpor tkinter  
+import tkinter.messagebox as msg
 
 top = tk.Tk()  # buat window utama
 top.title("Aplikasi Prediksi Prodi Pilihan")  # set judul window
@@ -29,6 +30,9 @@ def hasilPrediksi():
     nilai = []
     for n in daftar_nilai:
         nilai.append(n.get())  # ambil semua nilai dari entry (walau ga dipake)
+
+    # tampilkan hasilnya di messagebox
+    msg.showinfo("Hasil Prediksi", "Prodi Teknologi Informasi")
 
 # tombol hasil prediksi
 tombol = tk.Button(top, text="Hasil Prediksi", command=hasilPrediksi, bg="white")
